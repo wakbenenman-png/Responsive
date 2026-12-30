@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>schedule | Productivity Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <nav>
+            <h2>schedule <span>Tasks</span></h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#tasks">My Tasks</a></li>
+                <li><a href="#activities">Activities</a></li>
+                <li><a href="#books">My Books</a></li>
+                <li><a href="#progress">Progress</a></li>
+            </ul>
+
+            <button id="theme-btn">Dark Mode</button>
+        </nav>
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- DASHBOARD -->
+        <section id="home">
+
+            <h1>Welcome to schedule Tasks</h1>
+
+            <p>Organise your day, manage your activities and achieve more.</p>
+
+            <h3>Today's Overview</h3>
+
+            <div class="summary">
+
+                <div class="box">
+                    <h2 id="total-tasks">0</h2>
+                    <p>Total Tasks</p>
+                </div>
+
+                <div class="box">
+                    <h2 id="completed-tasks">0</h2>
+                    <p>Completed Tasks</p>
+                </div>
+
+                <div class="box">
+                    <h2 id="pending-tasks">0</h2>
+                    <p>Pending Tasks</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- MY TASKS -->
+        <section id="tasks">
+
+            <h2>My Tasks</h2>
+
+            <div class="task-input">
+
+                <input
+                    type="text"
+                    id="task-input"
+                    placeholder="Enter a new task..."
+                >
+
+                <button id="add-task">Add Task</button>
+
+            </div>
+
+            <ul id="task-list">
+                <!-- JavaScript will add tasks here -->
+            </ul>
+
+        </section>
+
+
+        <!-- DAILY ACTIVITIES -->
+        <section id="activities">
+
+            <h2>Daily Activities</h2>
+
+            <p>Organise your everyday activities.</p>
+
+            <input
+                type="text"
+                id="activity-input"
+                placeholder="Enter an activity..."
+            >
+
+            <button id="add-activity">Add Activity</button>
+
+            <ul id="activity-list">
+                <!-- Activities will appear here -->
+            </ul>
+
+        </section>
+
+
+        <!-- MY BOOKS -->
+        <section id="books">
+
+            <h2>My Reading Library</h2>
+
+            <p>Keep track of the books you are reading.</p>
+
+            <input
+                type="text"
+                id="book-title"
+                placeholder="Book title"
+            >
+
+            <input
+                type="text"
+                id="book-author"
+                placeholder="Author's name"
+            >
+
+            <button id="add-book">Add Book</button>
+
+            <div id="book-list">
+                <!-- Books will appear here -->
+            </div>
+
+        </section>
+
+
+        <!-- PROGRESS TRACKER -->
+        <section id="progress">
+
+            <h2>My Progress</h2>
+
+            <p>Monitor your productivity and achievements.</p>
+
+            <div class="progress-box">
+
+                <h3>Task Completion</h3>
+
+                <progress id="task-progress" value="0" max="100"></progress>
+
+                <p id="progress-text">0% completed</p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h3>schedule Tasks</h3>
+
+        <p>Organise. Focus. Achieve.</p>
+
+        <p>Built for schedule</p>
+
+        <p>&copy; 2026 schedule Tasks. All rights reserved.</p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
